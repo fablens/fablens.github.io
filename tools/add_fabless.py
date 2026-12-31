@@ -18,5 +18,8 @@ mast = '반도체 주간지</p><div class="edition">'
 assert s.count("</title>") == 1 and s.count(mast) == 1, "머리말 구조가 바뀌었습니다"
 s = s.replace("</title>", "</title>\n" + head, 1)
 s = s.replace(mast, '반도체 주간지 · <a href="/" style="color:inherit">반도체 위클리 홈</a></p><div class="edition">', 1)
+foot = "</main>"
+assert s.count(foot) == 1
+s = s.replace(foot, '<p style="padding:0 max(5vw,16px) 40px;text-align:center"><a href="/">반도체 위클리 홈으로</a></p>\n</main>', 1)
 (root/f"fabless/{nn}.html").write_text(s, encoding="utf-8")
 (root/"fabless/index.html").write_text(f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>팹리스 위클리</title><meta http-equiv="refresh" content="0;url={nn}.html"><link rel="canonical" href="{url}"><a href="{nn}.html">팹리스 위클리 최신 호 읽기</a></html>\n', encoding="utf-8")
