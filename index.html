@@ -5,6 +5,7 @@
 <meta name="description" content="매주 월요일 공정한 시선, 목요일 팹리스 위클리. 칩을 만드는 쪽과 맡기는 쪽에서 반도체 소식을 읽습니다.">
 <link rel="canonical" href="https://fablens.github.io/">
 <meta property="og:type" content="website"><meta property="og:title" content="반도체 위클리"><meta property="og:description" content="매주 월요일 공정한 시선, 목요일 팹리스 위클리. 칩을 만드는 쪽과 맡기는 쪽에서 반도체 소식을 읽습니다."><meta property="og:url" content="https://fablens.github.io/"><meta property="og:image" content="https://fablens.github.io/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="공정한 시선" href="/weekly/feed.xml"><link rel="alternate" type="application/rss+xml" title="팹리스 위클리" href="/fabless/feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 0a16 16 0 0 0 0 32z' fill='%23ffc400'/%3E%3Cpath d='M16 0a16 16 0 0 1 0 32z' fill='%231f35d1'/%3E%3C/svg%3E">
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-CJ2MYKK22Q')</script>
@@ -80,7 +81,7 @@ header .in{gap:4px 22px}header a{font-size:13px}
 <section class="band" id="cal" style="padding-top:0"><div class="in"><h2>함께 보는 일정</h2><p class="intro">2027년 초에 두 간행물이 확인할 날짜입니다. 보도나 관례에 기댄 날짜는 바뀔 수 있습니다.</p><ul class="cal" id="cl"></ul></div></section>
 <section class="band" id="issues" style="padding-top:0"><div class="in"><h2>최근 호</h2><div class="two-col" style="margin-top:22px"><div class="list" id="li"></div><div class="list"><h3>팹리스 위클리</h3><a href="/fabless/01.html" class="hub-issue"><img src="img/reading/fabless-01.webp" alt="" width="128" height="86" loading="lazy"><span><b>마지막 주문은 언제입니까</b><small>창간호, 12월 31일</small></span></a><div><b>2호부터 매주 목요일</b>산업 뉴스, 세계 동향, 논문, 정책에서 지난주와 달라진 점을 확인합니다.</div></div></div></div></section>
 <section class="band y" id="find"><div class="in"><div class="hub-find-top"><div><h2>공정한 시선에서 찾아보기</h2><p style="margin-bottom:26px">지난 호에 쌓인 내용을 주제와 숫자로 다시 볼 수 있습니다.</p></div><figure class="hub-find-art"><img src="img/reading/process-landscape.webp" alt="웨이퍼와 제조 장비, 적층 메모리를 표현한 반도체 산업 개념 이미지" width="1536" height="1024" loading="lazy"><figcaption>AI 생성 개념 이미지 · 실제 공장이나 공정 사양을 나타내지 않습니다.</figcaption></figure></div><div class="tools" id="tl"></div></div></section>
-<section class="band" id="mail"><div class="in"><h2>메일로 받아보기</h2><p>공정한 시선은 새 호가 나오면 메일로 보냅니다. 팹리스 위클리의 메일 구독은 준비하고 있습니다.</p><a class="go" href="https://manufacturinginsight.substack.com/subscribe?utm_source=hub&utm_medium=mail">공정한 시선 무료 구독</a></div></section>
+<section class="band" id="mail"><div class="in"><h2>메일로 받아보기</h2><p>공정한 시선은 새 호가 나오면 메일로 보냅니다. 팹리스 위클리의 메일 구독은 준비하고 있습니다. RSS 앱을 쓴다면 <a href="/fabless/feed.xml">팹리스 위클리 새 호 알림</a>을 먼저 등록할 수 있습니다.</p><a class="go" href="https://manufacturinginsight.substack.com/subscribe?utm_source=hub&utm_medium=mail">공정한 시선 무료 구독</a></div></section>
 </main>
 <footer class="band"><div class="in"><p>발행인 이창원. 공개 자료만 쓰고 출처를 밝힙니다.</p><p>두 간행물은 투자 권유가 아닙니다.</p></div></footer>
 <script>{
@@ -99,11 +100,13 @@ $('q').innerHTML='<div class="n h"></div><div class="y h">공정한 시선</div>
 $('cl').innerHTML=[
 ['1월 8일','y','삼성전자 4분기 잠정실적','관례·보도 기준'],
 ['1월 27일','y','반도체클러스터 지정 신청 마감','반도체특별법의 첫 지정 공모'],
-['1월 예상','b','국내생산세액공제 시행령 개정안','반도체 대상 품목이 정해집니다. 해설 자료 기준'],
+['1월 예정','b','국내생산세액공제 시행령 개정안','지원 품목과 공제 단가가 공개됩니다. 재정경제부 발언 보도 기준'],
 ['2월 14~18일','2','ISSCC 2027, 샌프란시스코','공정한 시선은 메모리, 팹리스 위클리는 설계 논문을 봅니다'],
 ['1~3월','b','시스템반도체 신규 연구개발 과제 접수','14개, 약 140억 원. 1월 세부 공고를 확인합니다. 산업통상부 공고 기준'],
+['1월 공고, 2~3월 접수','b','온센서 AI 반도체 고도화 기술개발','신규 5개, 90억 원. 산업통상부 공고 기준'],
 ['3월까지','b','프론티어 AI 컨소시엄 공모','국산 AI 반도체 사용 조건이 들어가는지 확인합니다. 보도 기준'],
-['4월까지','b','SK키파운드리 증설 장비 설치','8인치 생산 여력이 늘어나는지 확인합니다. 보도 기준']].map(([d,t,h,m])=>`<li><b>${d}</b>${t=='2'?'<span class="tag two" role="img" aria-label="공정한 시선과 팹리스 위클리"><i>공정</i><u>팹리스</u></span>':`<span class="tag ${t}">${t=='y'?'공정한 시선':'팹리스 위클리'}</span>`}<div>${h}<small>${m}</small></div></li>`).join('');
+['4월까지','b','SK키파운드리 증설 장비 설치','8인치 생산 여력이 늘어나는지 확인합니다. 보도 기준'],
+['4월 1일','b','창간호 예상 채점','세 가지 예상이 맞았는지 공개합니다']].map(([d,t,h,m])=>`<li><b>${d}</b>${t=='2'?'<span class="tag two" role="img" aria-label="공정한 시선과 팹리스 위클리"><i>공정</i><u>팹리스</u></span>':`<span class="tag ${t}">${t=='y'?'공정한 시선':'팹리스 위클리'}</span>`}<div>${h}<small>${m}</small></div></li>`).join('');
 $('li').innerHTML='<h3>공정한 시선</h3>'+[[27,'시장이 계약서보다 싸졌다','12월 28일'],[26,'다 팔린 내년, 좁혀진 1.5달러','12월 21일'],[25,'석 달 전의 네 질문, 12월의 답','12월 14일']].map(([n,t,d])=>`<a class="hub-issue" href="${W}gongjeong-${n}.html"><img src="img/reading/weekly-${n}.webp" alt="" width="128" height="86" loading="lazy"><span><b>${t}</b><small>${n}호, ${d}</small></span></a>`).join('')+`<a href="${W}"><b>지난 호 모두 보기</b></a>`;
 $('tl').innerHTML=[['calendar','반도체 일정','수출, 실적, 학회 날짜'],['dashboard','지표 대시보드','D램 가격과 수출 추이'],['companies','기업별 타임라인','8개 회사의 지난 소식'],['process-map','공정 지도','장비, 소재, 결함을 한눈에'],['distance','양산까지의 거리','새 기술이 언제 쓰일지'],['scorecard','예측 성적표','지난 전망을 채점한 결과'],['glossary','용어 사전','반도체 용어 58개'],['yield-calc','수율 계산기','칩 크기별 수율 계산']].map(([u,t,d])=>`<a href="${W}${u}.html"><b>${t}</b><span>${d}</span></a>`).join('');
 const cut=()=>{const p=document.querySelector('.split');p.style.setProperty('--cut',p.firstElementChild.offsetHeight+'px')};cut();const ro=new ResizeObserver(cut);ro.observe(document.querySelector('.split'));
