@@ -4,6 +4,7 @@
 
 - `index.html`: 대문. 새 호가 나오면 최신 호, 최근 호, 일정을 고칩니다.
 - `fabless/NN.html`: 팹리스 위클리 완성본. `python3 tools/add_fabless.py NN <완성본> "설명"`으로 넣습니다.
+- `fabless/index.html`: 팹리스 위클리 첫 화면. 원고 저장소의 `tools/build_home.py`로 만들며 직접 고치지 않습니다.
 - 공정한 시선은 별도 저장소에서 발행합니다.
 - 공개 자료만 씁니다. 투자 권유가 아닙니다.
 
